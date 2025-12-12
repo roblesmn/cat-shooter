@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: edbaf476b006a4da5846582501ff5faf
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - LifeDisplay: {instanceID: 0}
+  - ScoreDisplay: {instanceID: 0}
+  - ShadowScoreDisplay: {instanceID: 0}
+  - TitleScreen: {fileID: 6385610086656711116, guid: 90e24657fa52d44d3bc45786b8617921, type: 3}
+  - highScoreDisplay: {instanceID: 0}
+  - ShadowHighScoreDisplay: {instanceID: 0}
+  - munchSound: {fileID: 8300000, guid: 6c0e256e345ef490d8157fe2a2fa584b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

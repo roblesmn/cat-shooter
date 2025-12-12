@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e37f7d39035a54f7fb9f77a0adc2cdf8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - anim: {instanceID: 0}
+  - Attack1: {fileID: 3185492291864902170, guid: 00c7cf150f9e24ad1908421338c425b4, type: 3}
+  - Attack2: {fileID: 4698625825715846906, guid: 4c98415d2e9894037bb0e4c22bac104d, type: 3}
+  - TripleShot: {instanceID: 0}
+  - PlayerExplosion: {instanceID: 0}
+  - jumpSound: {fileID: 8300000, guid: 29dfe0ddd262f46b1a64a8d3c0b92383, type: 3}
+  - deathSound: {fileID: 8300000, guid: f8a50af3b15cf4b598e883320b98e7c9, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
